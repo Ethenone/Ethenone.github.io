@@ -14,7 +14,7 @@
 
 - 构建结合深度学习与统计证据聚合的分析框架，利用部分观测的甲基化片段进行肿瘤检测和肿瘤比例估计。
 - 设计模拟实验，与四种已发表方法比较，并在外部甲状腺癌队列上评估；关注相邻 CpG 位点依赖关系对方法的影响。
-- 第一作者论文正在审稿中。
+- 两篇第一作者论文正在审稿中。
 
 ### 单细胞克隆中的保守甲基化状态
 
@@ -49,9 +49,10 @@
 
 - “Cell-Specific DNA Methylation Markers in Plasma cfDNA Reveal Diagnostic Potential for Head and Neck Cancer.” *Journal of Cancer* 17(7), 1318–1330 (2026). [DOI: 10.7150/jca.133470](https://doi.org/10.7150/jca.133470)。**第一作者**。
 - “一种用于头颈癌早期检测的 cfDNA 甲基化标志物、筛选方法及检测试剂盒”，中国发明专利申请 **CN122060862A**，2026年5月公开。**学生第一发明人**。
-- “Assessing the Role of AI Agents in DNA Methylation Analysis and Biomarker Discovery.” *Preprints* 2026. [DOI: 10.20944/preprints202610.0608](https://doi.org/10.20944/preprints202610.0608.v1)。第一作者。
+- “Assessing the Role of AI Agents in DNA Methylation Analysis and Biomarker Discovery.” *Preprints* 2026. [DOI: 10.20944/preprints202610.0608](https://doi.org/10.20944/preprints202610.0608.v1)。第一作者，审稿中。
 - “Sequential Conformal Calibration under Recursive Selection.” *Arxiv*, 2026. [DOI: 10.48550/arXiv.2610.12937](https://doi.org/10.48550/arXiv.2610.12937). 其他作者，审稿中。
 - “Support-Adaptive Evidence Estimation for Partially Observed Binary Patterns in DNA Methylation Sequencing.” 第一作者，审稿中。
+- “MLP-Based Grading of Fragment Methylation Patterns Enhances Lung Epithelial cfDNA Detection in Plasma.” 第一作者，审稿中。
 - “RRBS-seq of Single-cell Clones Reveals Strictly Preserved Methylated or Unmethylated CpG Sites in Human Chromosomes.” 共同第一作者，论文撰写中。
 
 
@@ -89,6 +90,7 @@
 
 <h2 id="awards">主要荣誉与奖项</h2>
 
+- 上海交通大学生物医学工程学院研究生学业奖学金 （2025）
 - 上海交通大学生物医学工程学院毕业设计展示竞赛二等奖（2025）。
 - 钱学森杯科技创新竞赛三等奖（2025）。
 - 中国大学生数学竞赛二等奖（2023）。

@@ -14,7 +14,7 @@ M.S. student in Biology at Shanghai Jiao Tong University, interested in AI4Bio, 
 
 - Developed a framework that combines deep learning and statistical evidence aggregation to detect tumors and estimate tumor fraction from partially observed methylation fragments.
 - Designed simulation studies and compared the method with four published approaches; also evaluated it on an external thyroid cancer cohort, with attention to dependence among neighboring CpG sites.
-- A first-author manuscript is under review.
+- Two first-author manuscripts are under review.
 
 ### Conserved methylation states in single-cell clones
 
@@ -49,9 +49,10 @@ M.S. student in Biology at Shanghai Jiao Tong University, interested in AI4Bio, 
 
 - Cell-Specific DNA Methylation Markers in Plasma cfDNA Reveal Diagnostic Potential for Head and Neck Cancer. *Journal of Cancer* 17(7), 1318–1330 (2026). [DOI: 10.7150/jca.133470](https://doi.org/10.7150/jca.133470). **First author**.
 - A cfDNA methylation marker, screening method and detection kit for the early detection of head and neck cancer. Chinese patent application **CN122060862A**, published May 2026. **First student inventor**.
-- Assessing the Role of AI Agents in DNA Methylation Analysis and Biomarker Discovery. *Preprints*, 2026. [DOI: 10.20944/preprints202610.0608](https://doi.org/10.20944/preprints202610.0608.v1). First author.
+- Assessing the Role of AI Agents in DNA Methylation Analysis and Biomarker Discovery. *Preprints*, 2026. [DOI: 10.20944/preprints202610.0608](https://doi.org/10.20944/preprints202610.0608.v1). First author. Under review.
 - Sequential Conformal Calibration under Recursive Selection. *Arxiv*, 2026. [DOI: 10.48550/arXiv.2610.12937](https://doi.org/10.48550/arXiv.2610.12937). Co-author. Under review.
 - Support-Adaptive Evidence Estimation for Partially Observed Binary Patterns in DNA Methylation Sequencing. First author. Under review.
+- MLP-Based Grading of Fragment Methylation Patterns Enhances Lung Epithelial cfDNA Detection in Plasma. First author. Under review.
 - RRBS-seq of Single-cell Clones Reveals Strictly Preserved Methylated or Unmethylated CpG Sites in Human Chromosomes. Co-first author. Manuscript in preparation.
 
 
@@ -87,7 +88,7 @@ M.S. student in Biology at Shanghai Jiao Tong University, interested in AI4Bio, 
 - **Languages:** Chinese and Cantonese (native); English (IELTS 7.0).
 
 <h2 id="awards">Selected Honors & Awards</h2>
-
+- Graduate Academic Scholarship, SJTU School of Biomedical Engineering (2025).
 - Second Prize, Graduation Project Exhibition Competition, SJTU School of Biomedical Engineering (2025).
 - Third Prize, Tsien Hsue-shen Cup Science and Technology Innovation Competition (2025).
 - Second Prize, Mathematics Competition of Chinese College Students (2023).
