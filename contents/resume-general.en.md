@@ -4,58 +4,48 @@
 
 <h2 id="profile">Profile</h2>
 
-M.S. student in Biology at Shanghai Jiao Tong University, interested in AI4Bio, deep learning, machine learning, statistical modeling, and computational biology. 
+M.S. student in Shanghai Jiao Tong University School of Biomedical Engineering, interested in AI4Bio, deep learning, computational biology and AI for bioinformatics.
+
+**Languages** · Chinese and Cantonese (native) · English (IELTS 7.0)
 
 <h2 id="research">Selected Research Experience</h2>
 
-### Fragment-level cfDNA methylation modeling for cancer detection
+### AI for DNA Methylation Biomarker Discovery and Cancer Detection
 
-<p class="meta">Shanghai Jiao Tong University · Jun. 2026–present · Supervisor: Dr. Yani Kang</p>
+<p class="meta">Shanghai Jiao Tong University · Mar. 2024–present · Supervisors: Dr. Yani Kang, Prof. Zhifeng Shao, Prof. Daniel Mark Czajkowsky</p>
 
-- Developed a framework that combines deep learning and statistical evidence aggregation to detect tumors and estimate tumor fraction from partially observed methylation fragments.
-- Designed simulation studies and compared the method with four published approaches; also evaluated it on an external thyroid cancer cohort, with attention to dependence among neighboring CpG sites.
-- Two first-author manuscripts are under review.
+- **Keywords:** Deep learning, cfDNA, DNA methylation, biomarker discovery, cancer detection, DNA methylation fidelity.
+- **Methods and skills:** Targeted bisulfite sequencing, MBD-seq, whole-genome bisulfite sequencing; data mining and biomarker discovery using deep learning, machine learning, R, Python, and Linux.
+- Developed computational workflows to discover tissue-specific methylation markers from WGBS data and analyze fragment-level cfDNA with statistical and deep-learning models for cancer detection.
+- Developed a statistical workflow for analyzing RRBS data from single-cell clones. Used Markov models and likelihood estimation to distinguish CpG sites that consistently retain their methylated or unmethylated states from patterns attributable to chance.
+- **Related publications and intellectual property:**
+  - Cell-Specific DNA Methylation Markers in Plasma cfDNA Reveal Diagnostic Potential for Head and Neck Cancer. *Journal of Cancer* 17(7), 1318–1330 (2026). [DOI: 10.7150/jca.133470](https://doi.org/10.7150/jca.133470). **First author**.
+  - A cfDNA methylation marker, screening method and detection kit for the early detection of head and neck cancer. Chinese patent application **CN122060862A**, published May 2026. **First student inventor**.
+  - Assessing the Role of AI Agents in DNA Methylation Analysis and Biomarker Discovery. *Preprints*, 2026. [DOI: 10.20944/preprints202610.0608](https://doi.org/10.20944/preprints202610.0608.v3). **First author**. Under review.
+  - Support-Adaptive Evidence Estimation for Partially Observed Binary Patterns in DNA Methylation Sequencing. **First author**. Under review.
+  - MLP-Based Grading of Fragment Methylation Patterns Enhances Lung Epithelial cfDNA Detection in Plasma. *Scientific Reports*. **First author**. Under review.
+  - RRBS-seq of Single-cell Clones Reveals Rule of DNA Methylation Fidelity. **Co-first author**. Manuscript in preparation.
 
-### Conserved methylation states in single-cell clones
+### Single-Cell Transcriptomic Analysis Reveal Basal State of Cells
 
-<p class="meta">Shanghai Jiao Tong University · May 2026–present · Supervisors: Dr. Yani Kang and Prof. Zhifeng Shao</p>
+<p class="meta">Shanghai Jiao Tong University · Supervisors: Dr. Yani Kang, Prof. Zhifeng Shao and Prof. Daniel Mark Czajkowsky</p>
 
-- Developed a Markov and likelihood-based model for RRBS data to distinguish persistent methylated or unmethylated CpG sites from stochastic observations.
-- Built model-fitting and statistical analysis workflows for single-cell clone sequencing data.
-- A co-first-author manuscript is in preparation.
+- Investigated changes in gene expression during in vitro storage using single-cell RNA sequencing (scRNA-seq) data.
 
-### cfDNA methylation markers for head and neck cancer
-
-<p class="meta">Shanghai Jiao Tong University · 2024–2025 · Supervisor: Dr. Yani Kang</p>
-
-- Analyzed WGBS profiles from 205 samples across 39 healthy tissue types to identify head and neck tissue-specific methylation sites. Consolidated 1,157 candidate CpG sites into 11 regional markers.
-- Integrated genomic annotation, specificity analysis, and visualization with targeted bisulfite sequencing of plasma cfDNA for experimental validation.
-- The work led to a first-author paper and a published Chinese patent application.
-
-### Cell segmentation and recognition in pathology images
+### Cell Segmentation and Recognition in Pathology Images
 
 <p class="meta">Shanghai Jiao Tong University · Sep. 2023–Mar. 2024 · Supervisor: Prof. Lichi Zhang</p>
 
-- Reproduced and evaluated cell segmentation and abnormal-cell recognition methods for immunohistochemistry images.
-- Combined recognition models with a multilayer perceptron and connected segmentation and recognition into one image-analysis pipeline.
+- Reproduced and evaluated methods for cell segmentation and abnormal cell recognition in immunohistochemistry images.
+- Combined recognition models with a multilayer perceptron and integrated segmentation and recognition into a single image analysis pipeline.
 
-### Lung cell-specific methylation marker analysis
+### Sequential Conformal Calibration for Multistage Decisions
 
-<p class="meta">Shanghai Jiao Tong University · Mar.–Jun. 2024 · Supervisor: Dr. Yani Kang</p>
+<p class="meta">Georgia Institute of Technology · 2026</p>
 
-- Used wgbstools to screen cell-specific methylation sites in lung tissue; performed gene annotation, functional analysis, clustering, and visualization.
-
-<h2 id="publications">Publications & Intellectual Property</h2>
-
-- Cell-Specific DNA Methylation Markers in Plasma cfDNA Reveal Diagnostic Potential for Head and Neck Cancer. *Journal of Cancer* 17(7), 1318–1330 (2026). [DOI: 10.7150/jca.133470](https://doi.org/10.7150/jca.133470). **First author**.
-- A cfDNA methylation marker, screening method and detection kit for the early detection of head and neck cancer. Chinese patent application **CN122060862A**, published May 2026. **First student inventor**.
-- Assessing the Role of AI Agents in DNA Methylation Analysis and Biomarker Discovery. *Preprints*, 2026. [DOI: 10.20944/preprints202610.0608](https://doi.org/10.20944/preprints202610.0608.v1). First author. Under review.
-- Sequential Conformal Calibration under Recursive Selection. *Arxiv*, 2026. [DOI: 10.48550/arXiv.2610.12937](https://doi.org/10.48550/arXiv.2610.12937). Co-author. Under review.
-- Support-Adaptive Evidence Estimation for Partially Observed Binary Patterns in DNA Methylation Sequencing. First author. Under review.
-- MLP-Based Grading of Fragment Methylation Patterns Enhances Lung Epithelial cfDNA Detection in Plasma. First author. Under review.
-- RRBS-seq of Single-cell Clones Reveals Strictly Preserved Methylated or Unmethylated CpG Sites in Human Chromosomes. Co-first author. Manuscript in preparation.
-
-
+- Studied how to preserve finite-sample coverage guarantees in conformal calibration when earlier decisions determine which observations are eligible for later stages.
+- Publication: 
+  - Sequential Conformal Calibration under Recursive Selection. *Arxiv*, 2026. [arXiv:2610.12937](https://doi.org/10.48550/arXiv.2610.12937). Co-author. under review.
 
 <h2 id="projects">Selected Project</h2>
 
@@ -68,9 +58,12 @@ M.S. student in Biology at Shanghai Jiao Tong University, interested in AI4Bio, 
 
 <h2 id="education">Education</h2>
 
-**Shanghai Jiao Tong University**, School of Biomedical Engineering — M.S. in Biology, Sep. 2025–Present. GPA: 3.70/4.00.
+**Shanghai Jiao Tong University**, School of Biomedical Engineering
+- Master of Science, Sep. 2025–Present. GPA: 3.70/4.00.
+- Research focus: Computational biology and bioinformatics, AI for biology.
 
-**Shanghai Jiao Tong University**, School of Biomedical Engineering — B.E. in Biomedical Engineering, Sep. 2021–Jun. 2025. Average score: 88.7/100.
+**Shanghai Jiao Tong University**, School of Biomedical Engineering
+- Bachelor of Engineering, Sep. 2021–Jun. 2025. Average score: 88.7/100.
 
 **Guangdong Experimental Middle School** —Sep. 2018–Jun. 2021.
 
@@ -78,17 +71,11 @@ M.S. student in Biology at Shanghai Jiao Tong University, interested in AI4Bio, 
 
 - **Teaching Assistant, Shanghai Jiao Tong University** (2025–present): Participation in Research Program; Internship and Innovation of Science and Technology I.
 - **Biology Research Assistant, High School Affiliated to Shanghai Jiao Tong University, Minhang Branch** (Jul. 2026): Guided student research projects and experiments.
-- **Professional Intern, Shanghai Sixth People's Hospital** (Jun.–Aug. 2023).
-
-<h2 id="skills">Skills</h2>
-
-- **Programming and tools:** Python, R, C++, JavaScript, MATLAB, Java; Git, Linux, Bash.
-- **Methods:** machine learning, statistical modeling, simulation, sequencing-data analysis, WGBS/RRBS workflows, and data visualization.
-- **Laboratory:** gDNA/cfDNA extraction, PCR, targeted bisulfite sequencing, whole-genome bisulfite sequencing.
-- **Languages:** Chinese and Cantonese (native); English (IELTS 7.0).
+- **Professional Intern, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiaotong University** (Jun.–Aug. 2023).
 
 <h2 id="awards">Selected Honors & Awards</h2>
-- Graduate Academic Scholarship, SJTU School of Biomedical Engineering (2025).
+
+- Graduate Academic Scholarship, SJTU School of Biomedical Engineering (2025, 2026).
 - Second Prize, Graduation Project Exhibition Competition, SJTU School of Biomedical Engineering (2025).
 - Third Prize, Tsien Hsue-shen Cup Science and Technology Innovation Competition (2025).
 - Second Prize, Mathematics Competition of Chinese College Students (2023).

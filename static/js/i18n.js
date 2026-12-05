@@ -2,10 +2,10 @@
   "use strict";
   const files = { en: "contents/resume-general.en.md", zh: "contents/resume-general.zh.md" };
   const labels = {
-    en: { title: "Tianci Wang | CV", toggle: "中文", print: "Print / PDF", loading: "Loading CV…", error: "The CV could not be loaded. Please refresh the page.", nav: ["Profile", "Research", "Publications", "Projects", "Education"] },
-    zh: { title: "王天赐 | 简历", toggle: "EN", print: "打印 / PDF", loading: "正在加载简历…", error: "简历加载失败，请刷新页面。", nav: ["简介", "科研", "论文成果", "项目", "教育"] },
+    en: { title: "Tianci Wang | CV", toggle: "中文", print: "Print / PDF", loading: "Loading CV…", error: "The CV could not be loaded. Please refresh the page.", nav: ["Profile", "Research", "Projects", "Education"] },
+    zh: { title: "王天赐 | 简历", toggle: "EN", print: "打印 / PDF", loading: "正在加载简历…", error: "简历加载失败，请刷新页面。", nav: ["简介", "科研", "项目", "教育"] },
   };
-  const navItems = ["profile", "research", "publications", "projects", "education"];
+  const navItems = ["profile", "research", "projects", "education"];
   const content = document.getElementById("resume-content");
   const status = document.getElementById("resume-loading");
   const toggle = document.getElementById("lang-toggle");
