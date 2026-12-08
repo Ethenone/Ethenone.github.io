@@ -44,7 +44,7 @@ M.S. student in Shanghai Jiao Tong University School of Biomedical Engineering, 
 
 ### Sequential Conformal Calibration for Multistage Decisions
 
-<p class="meta">Georgia Institute of Technology, ISyE · Jul. –Oct. 2026</p>
+<p class="meta">Georgia Institute of Technology, ISyE · Jul.–Oct. 2026</p>
 
 - Studied how to preserve finite-sample coverage guarantees in conformal calibration when earlier decisions determine which observations are eligible for later stages.
 - Publication: 
@@ -72,9 +72,23 @@ M.S. student in Shanghai Jiao Tong University School of Biomedical Engineering, 
 
 <h2 id="teaching">Teaching & Professional Experience</h2>
 
-- **Teaching Assistant, Shanghai Jiao Tong University** (2025–present). Supported the Participation in Research Program and the Internship and Innovation of Science and Technology I course. Also mentored undergraduate students on their capstone projects.
-- **Biology Research Assistant, High School Affiliated to Shanghai Jiao Tong University, Minhang Branch** (Jul. 2026). Taught biology and bioinformatics courses and guided students through research projects and experiments.
-- **Professional Intern, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University** (Jun.–Aug. 2023). Identified clinical needs and designed a computer vision system for the Rehabilitation Department to support patient rehabilitation.
+**Shanghai Jiao Tong University**
+
+<p class="meta">Teaching Assistant · Sep. 2025–present</p>
+
+- Supported the Participation in Research Program and the Internship and Innovation of Science and Technology I course. Also mentored undergraduate students on their capstone projects.
+
+**High School Affiliated to Shanghai Jiao Tong University, Minhang Branch**
+
+<p class="meta">Biology Research Assistant · Jul. 2026</p>
+
+- Taught biology and bioinformatics courses and guided students through research projects and experiments.
+
+**Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University**
+
+<p class="meta">Professional Intern · Jun.–Aug. 2023</p>
+
+- Identified clinical needs and designed a computer vision system for the Rehabilitation Department to support patient rehabilitation.
 
 <h2 id="awards">Selected Honors & Awards</h2>
 
