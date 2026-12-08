@@ -12,7 +12,8 @@ M.S. student in Shanghai Jiao Tong University School of Biomedical Engineering, 
 
 ### AI for DNA Methylation Biomarker Discovery and Cancer Detection
 
-<p class="meta">Shanghai Jiao Tong University · Mar. 2024–present · Supervisors: Dr. Yani Kang, Prof. Zhifeng Shao, Prof. Daniel Mark Czajkowsky</p>
+<p class="meta">Shanghai Jiao Tong University, School of Biomedical Engineering · Mar. 2024–present<br>
+  Supervisors: Dr. Yani Kang, Prof. Zhifeng Shao, Prof. Daniel Mark Czajkowsky</p>
 
 - **Keywords:** Deep learning, cfDNA, DNA methylation, biomarker discovery, cancer detection, DNA methylation fidelity.
 - **Methods and skills:** Targeted bisulfite sequencing, MBD-seq, whole-genome bisulfite sequencing; data mining and biomarker discovery using deep learning, machine learning, R, Python, and Linux.
@@ -28,20 +29,22 @@ M.S. student in Shanghai Jiao Tong University School of Biomedical Engineering, 
 
 ### Single-Cell Transcriptomic Analysis Reveal Basal State of Cells
 
-<p class="meta">Shanghai Jiao Tong University · Supervisors: Dr. Yani Kang, Prof. Zhifeng Shao and Prof. Daniel Mark Czajkowsky</p>
+<p class="meta">Shanghai Jiao Tong University, School of Biomedical Engineering · Sep. 2025–present<br>
+  Supervisors: Dr. Yani Kang, Prof. Zhifeng Shao and Prof. Daniel Mark Czajkowsky</p>
 
 - Investigated changes in gene expression during in vitro storage using single-cell RNA sequencing (scRNA-seq) data.
 
 ### Cell Segmentation and Recognition in Pathology Images
 
-<p class="meta">Shanghai Jiao Tong University · Sep. 2023–Mar. 2024 · Supervisor: Prof. Lichi Zhang</p>
+<p class="meta">Shanghai Jiao Tong University, School of Biomedical Engineering · Sep. 2023–Mar. 2024<br>
+  Supervisor: Prof. Lichi Zhang</p>
 
 - Reproduced and evaluated methods for cell segmentation and abnormal cell recognition in immunohistochemistry images.
 - Combined recognition models with a multilayer perceptron and integrated segmentation and recognition into a single image analysis pipeline.
 
 ### Sequential Conformal Calibration for Multistage Decisions
 
-<p class="meta">Georgia Institute of Technology · 2026</p>
+<p class="meta">Georgia Institute of Technology, ISyE · Jul. –Oct. 2026</p>
 
 - Studied how to preserve finite-sample coverage guarantees in conformal calibration when earlier decisions determine which observations are eligible for later stages.
 - Publication: 
@@ -49,12 +52,12 @@ M.S. student in Shanghai Jiao Tong University School of Biomedical Engineering, 
 
 <h2 id="projects">Selected Project</h2>
 
-### Interactive Travel Atlas &amp; Transportation Data Visualization
+### Interactive Travel Atlas & Transportation Data Visualization
 
-<p class="meta">Independent project · JavaScript, web mapping, data visualization</p>
+<p class="meta">Independent project</p>
 
-- Designed an interactive web application for air, rail, and road travel records, with route maps and geographic coverage statistics.
-- Built Python data pipelines with pandas, GeoPandas, Shapely, and pyogrio; implemented maps and dashboards using JavaScript, MapLibre GL JS, and ECharts. [Demo](https://ethenone.github.io/Travel-map/).
+- **Skills** · Geospatial data acquiring and processing with Python, pandas, GeoPandas, Shapely, and pyogrio. Web mapping and visualization with JavaScript, MapLibre GL JS, and ECharts.
+- Built a data pipeline and an interactive web app for exploring air, rail, and road travel records through route maps and dashboards that summarize geographic coverage. [Live demo](https://ethenone.github.io/Travel-map/).
 
 <h2 id="education">Education</h2>
 
@@ -69,9 +72,9 @@ M.S. student in Shanghai Jiao Tong University School of Biomedical Engineering, 
 
 <h2 id="teaching">Teaching & Professional Experience</h2>
 
-- **Teaching Assistant, Shanghai Jiao Tong University** (2025–present): Participation in Research Program; Internship and Innovation of Science and Technology I.
-- **Biology Research Assistant, High School Affiliated to Shanghai Jiao Tong University, Minhang Branch** (Jul. 2026): Guided student research projects and experiments.
-- **Professional Intern, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiaotong University** (Jun.–Aug. 2023).
+- **Teaching Assistant, Shanghai Jiao Tong University** (2025–present). Supported the Participation in Research Program and the Internship and Innovation of Science and Technology I course. Also mentored undergraduate students on their capstone projects.
+- **Biology Research Assistant, High School Affiliated to Shanghai Jiao Tong University, Minhang Branch** (Jul. 2026). Taught biology and bioinformatics courses and guided students through research projects and experiments.
+- **Professional Intern, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University** (Jun.–Aug. 2023). Identified clinical needs and designed a computer vision system for the Rehabilitation Department to support patient rehabilitation.
 
 <h2 id="awards">Selected Honors & Awards</h2>
 
