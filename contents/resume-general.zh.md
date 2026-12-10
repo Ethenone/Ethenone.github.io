@@ -15,22 +15,72 @@
 <p class="meta">上海交通大学生物医学工程学院 · 2024年3月至今<br>
   指导老师：康亚妮博士、邵志峰教授、Daniel Mark Czajkowsky 教授</p>
 
-- **关键词:** 深度学习、cfDNA、DNA 甲基化、标志物发现、癌症检测、DNA 甲基化保真性。
-- **方法与技能:** 靶向亚硫酸氢盐测序、MBD-seq、全基因组亚硫酸氢盐测序；使用深度学习、机器学习、R、Python 和 Linux 进行数据挖掘与标志物发现。
-- 构建计算分析流程，从 WGBS 数据中发现组织特异性甲基化标志物，并结合统计与深度学习模型分析片段级 cfDNA 信号，用于癌症检测。
-- 搭建单细胞克隆 RRBS 数据的统计分析流程，使用马尔可夫模型和似然估计，区分稳定保持甲基化或未甲基化状态的 CpG 位点与随机出现的模式。
-- **相关论文与知识产权:**
-  - Cell-Specific DNA Methylation Markers in Plasma cfDNA Reveal Diagnostic Potential for Head and Neck Cancer. *Journal of Cancer* 17(7), 1318–1330 (2026). [DOI: 10.7150/jca.133470](https://doi.org/10.7150/jca.133470)。**第一作者**。
-  - 一种用于头颈癌早期检测的 cfDNA 甲基化标志物、筛选方法及检测试剂盒，中国发明专利申请 **CN122060862A**，2026年5月公开。**学生第一发明人**。
-  - Assessing the Role of AI Agents in DNA Methylation Analysis and Biomarker Discovery. *Preprints*，2026。[DOI: 10.20944/preprints202610.0608](https://doi.org/10.20944/preprints202610.0608.v3)。**第一作者**，审稿中。
-  - Support-Adaptive Evidence Estimation for Partially Observed Binary Patterns in DNA Methylation Sequencing. **第一作者**. 审稿中.
-  - MLP-Based Grading of Fragment Methylation Patterns Enhances Lung Epithelial cfDNA Detection in Plasma. *Scientific Reports*. **第一作者**. 审稿中.
-  - RRBS-seq of Single-cell Clones Reveals Rule of DNA Methylation Fidelity. **共同第一作者**. 稿件撰写中.
+**技能** · DNA 甲基化测序、数据挖掘、深度学习、R、Python。
 
-### 单细胞测序揭示细胞本质
+<div class="publication-card">
+
+#### [Cell-Specific DNA Methylation Markers in Plasma cfDNA Reveal Diagnostic Potential for Head and Neck Cancer](https://doi.org/10.7150/jca.133470)
+
+*Journal of Cancer* 17(7), 1318–1330 (2026) · **第一作者**
+
+分析覆盖 **39 类组织或细胞的 205 个 WGBS 样本**，筛出 **1,157 个细胞类型特异性 CpG 位点和 11 个候选区域标志物**。
+
+<div class="related-patent">
+
+**相关专利申请**<br>
+一种用于头颈癌早期检测的 cfDNA 甲基化标志物、筛选方法及检测试剂盒<br>
+中国发明专利申请 **CN122060862A** · 2026年5月公开 · **学生第一发明人**
+
+</div>
+
+</div>
+
+<div class="publication-card">
+
+#### [Assessing the Role of AI Agents in DNA Methylation Analysis and Biomarker Discovery](https://doi.org/10.20944/preprints202610.0608.v3)
+
+*Preprints*（2026）· **第一作者** · 审稿中
+
+筛查 **2,801 条去重文献记录**，提出**五组对照评估框架**，用于比较 AI 智能体、固定流程和基于规则的甲基化分析流程。
+
+</div>
+
+<div class="publication-card">
+
+#### Support-Adaptive Evidence Estimation for Partially Observed Binary Patterns in DNA Methylation Sequencing
+
+**第一作者** · 审稿中
+
+开发统计方法，从测序片段中部分观测到的甲基化模式估计证据。
+
+</div>
+
+<div class="publication-card">
+
+#### MLP-Based Grading of Fragment Methylation Patterns Enhances Lung Epithelial cfDNA Detection in Plasma
+
+**第一作者** · *Scientific Reports* 审稿中
+
+开发多层感知机，对片段级甲基化模式打分，用于检测血浆中来源于肺上皮细胞的 cfDNA。
+
+</div>
+
+<div class="publication-card">
+
+#### RRBS-seq of Single-cell Clones Reveals Rule of DNA Methylation Fidelity
+
+**共同第一作者** · 稿件撰写中
+
+搭建单细胞克隆 RRBS 数据的统计分析流程，利用马尔可夫模型和似然估计区分稳定的 CpG 甲基化状态与随机模式。
+
+</div>
+
+### 体外保存期间癌细胞的单细胞转录组分析
 
 <p class="meta">上海交通大学生物医学工程学院 · 2025年9月至今<br>
   指导老师：康亚妮博士、邵志峰教授、Daniel Mark Czajkowsky 教授</p>
+
+**技能** · 实验设计与管理、单细胞 RNA 测序。
 
 - 利用单细胞 RNA 测序（scRNA-seq）数据，研究癌细胞在体外保存期间的基因表达变化。
 
@@ -39,17 +89,17 @@
 <p class="meta">上海交通大学生物医学工程学院 · 2023年9月–2024年3月<br>
   指导老师：张立箎教授</p>
 
+**技能** · 计算机视觉、细胞分割、细胞识别、深度学习。
+
 - 复现并评估免疫组化图像中的细胞分割和异常细胞识别方法。
 - 使用多层感知机融合识别模型，将细胞分割与识别整合到同一套图像分析流程中。
 
 ### 多阶段决策中的序贯共形校准
 
-<p class="meta">佐治亚理工学院 ISyE · 2026年7月至10月</p>
+<p class="meta">佐治亚理工学院 ISyE · 暑期科研交流 · 2026年7月至10月</p>
 
 - 研究在前序决策筛选后续样本的条件下，如何通过共形校准保证有限样本覆盖率。
-- 成果: 
-  - Sequential Conformal Calibration under Recursive Selection.  *Arxiv*, 2026. [arXiv:2610.12937](https://doi.org/10.48550/arXiv.2610.12937). 共同作者. 审稿中.
-
+- Sequential Conformal Calibration under Recursive Selection. *arXiv*，2026年。[arXiv:2610.12937](https://doi.org/10.48550/arXiv.2610.12937)。共同作者，审稿中。
 
 <h2 id="projects">项目</h2>
 

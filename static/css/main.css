@@ -21,9 +21,23 @@ a { color: var(--accent); }
 .resume-content ul { padding-left: 1.35rem; margin-bottom: .8rem; }
 .resume-content li { margin-bottom: .2rem; }
 .resume-content .meta { color: var(--muted); font-size: .9rem; }
+.resume-content .publication-card {
+  background: #f7f9fb;
+  border: 1px solid var(--rule);
+  border-radius: .5rem;
+  margin: .65rem 0;
+  padding: .8rem 1rem;
+}
+.resume-content .publication-card h4 { margin-top: 0; line-height: 1.45; }
+.resume-content .publication-card p:last-child { margin-bottom: 0; }
+.resume-content .related-patent { border-top: 1px solid var(--rule); margin-top: .65rem; padding-top: .6rem; }
 .resume-content .contact { color: var(--muted); overflow-wrap: anywhere; }
 .resume-content .contact a { margin-right: .4rem; }
 .resume-footer { color: var(--muted); font-size: .85rem; text-align: center; }
+@media screen {
+  .resume-content ul + h3 { margin-top: 1.65rem; }
+  .resume-content .publication-card + h3 { margin-top: 1.9rem; }
+}
 @media (max-width: 800px) { .resume-header .container { justify-content: center !important; } .resume-nav { justify-content: center; order: 3; width: 100%; } }
 @media print {
   @page { margin: 14mm; }
@@ -34,6 +48,7 @@ a { color: var(--accent); }
   .resume-content h2 { margin-top: 1.2rem; scroll-margin-top: 0; }
   .resume-content h2, .resume-content h3, .resume-content h4 { break-after: avoid; }
   .resume-content li { break-inside: avoid; }
+  .resume-content .publication-card { background: #fff; break-inside: avoid; padding: .5rem .65rem; }
   .resume-content a { color: inherit; text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
   .resume-content a[href^="https://"]::after,
   .resume-content a[href^="http://"]::after {
